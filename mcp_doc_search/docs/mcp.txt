@@ -1,0 +1,1 @@
+MCP standardizes communication between clients and servers.
